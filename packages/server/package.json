@@ -5,6 +5,11 @@
         "dev": "node src/index.js"
     },
     "dependencies": {
-        "ws": "^8.16.0"
+        "cors": "^2.8.6",
+        "express": "^5.2.1",
+        "mediasoup": "^3.19.3",
+        "peer": "^1.0.2",
+        "uuid": "^13.0.0",
+        "ws": "^8.19.0"
     }
 }
